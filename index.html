@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Choice</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: black;
+      color: white;
+      font-family: 'Arial', sans-serif;
+      flex-direction: column;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    h1 {
+      font-size: 2rem;
+      color: #00ffcc;
+      text-shadow: 0 0 10px #00ffcc, 0 0 20px #00ffcc;
+      margin-bottom: 50px;
+      animation: pulse 2s infinite alternate;
+    }
+
+    @keyframes pulse {
+      0% { text-shadow: 0 0 10px #00ffcc; }
+      50% { text-shadow: 0 0 20px #00ffcc, 0 0 40px #00ffcc; }
+      100% { text-shadow: 0 0 10px #00ffcc; }
+    }
+
+    .btn {
+      padding: 15px 40px;
+      margin: 15px;
+      border: 2px solid #00ffcc;
+      background: transparent;
+      color: #00ffcc;
+      font-size: 1.5rem;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .btn:hover {
+      background: #00ffcc;
+      color: black;
+      text-shadow: none;
+      transform: scale(1.1);
+    }
+  </style>
+</head>
+<body>
+  <h1>Choose your path...</h1>
+  <div>
+    <button class="btn" onclick="goNext()">LOVE ❤️</button>
+    <button class="btn" onclick="goNext()">FEAR 👁️</button>
+  </div>
+
+  <script>
+    function goNext() {
+      window.location.href = "https://site3-nine-lovat.vercel.app/";
+    }
+  </script>
+</body>
+</html>
